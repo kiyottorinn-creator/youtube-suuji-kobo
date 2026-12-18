@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数字工房の見本｜表1枚から、出典つきの解説動画の中身を組む</title>
+<style>
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;margin:0;padding:16px;background:#eef1f4;color:#1b2430;line-height:1.7}
+.w{max-width:1000px;margin:0 auto}
+h1{font-size:20px;margin:0 0 6px}
+h2{font-size:16px;margin:22px 0 8px;border-left:6px solid #0f7b6c;padding-left:9px}
+.lead{font-size:13px;color:#4a5460;margin:0 0 14px}
+.note{background:#fff8e1;border:1px solid #f0d58c;border-radius:8px;padding:10px 12px;font-size:13px;margin:0 0 14px}
+.box{background:#fff;border:1px solid #dde2e8;border-radius:10px;padding:12px;margin:0 0 12px}
+label{display:block;font-weight:700;font-size:13px;margin:0 0 4px}
+textarea{width:100%;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px;line-height:1.6;border:1px solid #c9d2db;border-radius:7px;padding:8px;background:#fcfdfe}
+.ta1{height:150px}.ta2{height:150px}.ta3{height:170px}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0}
+button{font-family:inherit;font-size:13px;font-weight:700;border:0;border-radius:7px;padding:9px 14px;cursor:pointer}
+.b1{background:#0f7b6c;color:#fff}.b2{background:#e4e9ee;color:#1b2430}
+.err{background:#fdecea;border:1px solid #f5c2bd;color:#9b1c13;border-radius:8px;padding:10px;font-size:13px;display:none;white-space:pre-wrap;margin:0 0 12px}
+video{width:100%;background:#000;border-radius:10px}
+.sum{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.sum div{background:#fff;border:1px solid #dde2e8;border-radius:8px;padding:7px 11px;min-width:104px}
+.sum b{display:block;font-size:20px;color:#0f7b6c}.sum span{font-size:11px;color:#5a6472}
+table{border-collapse:collapse;width:100%;background:#fff;font-size:12px;margin:0 0 10px}
+th,td{border:1px solid #dde2e8;padding:5px 7px;text-align:left;vertical-align:top}
+th{background:#0f7b6c;color:#fff;position:sticky;top:0}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.ng td{background:#fdecea}
+.scroll{max-height:420px;overflow:auto;border:1px solid #dde2e8;border-radius:8px}
+.zu{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px}
+.zu div{background:#fff;border:1px solid #dde2e8;border-radius:8px;padding:8px}
+.zu svg{width:100%;height:auto;display:block}
+.zu p{font-size:11px;color:#5a6472;margin:6px 0 0}
+a{color:#0f7b6c}
+footer{font-size:12px;color:#5a6472;margin:20px 0 40px}
+</style></head><body><div class="w">
+
+<h1>数字工房の見本</h1>
+<p class="lead">表（CSV）1枚と、出典メモ1枚から、解説動画の中身（検算・図・語り原稿・字幕・概要欄）を組むところまでを、このページで動かせます。コマンドで動かしたときと同じ関数を、そのまま読み込んでいます。</p>
+
+<div class="note">
+この見本の数字は<b>架空ではありません</b>。世界銀行の世界開発指標から2026年12月18日に取った、日本の5つの数字（総人口・65歳以上の割合・平均寿命・1000人あたりの出生数・都市に住む人の割合）です。<br>
+ただし、<b>この動画はYouTubeに投稿していません。</b>再生数も、登録者も、広告収益も、収益化の審査も、1つも測っていません。測ったのは「何秒で、何が、どれだけ正しく出るか」までです。<br>
+入力したものはどこにも送っていません。このページの中だけで動きます。
+</div>
+
+<h2>1. 出てきた本編（9分46秒）</h2>
+<video controls preload="metadata" poster="zu/sho_01.png" src="honpen.mp4"></video>
+<p class="lead">19章 / 104文 / 図12枚。語りは macOS 同梱の読み上げ（Kyoko）です。字幕と概要欄も下に置いてあります。</p>
+<div class="sum">
+<div><b>104/104</b><span>検算が一致</span></div>
+<div><b>104</b><span>文</span></div>
+<div><b>9分46秒</b><span>本編の尺</span></div>
+<div><b>1</b><span>人が見る箇所</span></div>
+<div><b>18</b><span>入れなかった数字</span></div>
+<div><b>23</b><span>丸めた数字</span></div>
+<div><b>12</b><span>読み上げの言い換え</span></div>
+<div><b>125.191</b><span>通しの秒</span></div>
+</div>
+<p class="lead">
+置いてあるもの:
+<a href="genko.md">語り原稿</a> ／
+<a href="gaiyou.txt">概要欄（出典つき）</a> ／
+<a href="jimaku.srt">字幕</a> ／
+<a href="kensan.tsv">検算の全件</a> ／
+<a href="hito_ga_miru.tsv">人が見る箇所</a> ／
+<a href="daicho.html">台帳（1枚で全部）</a> ／
+<a href="data.csv">元の表</a>
+</p>
+
+<h2>2. 書き換えて、組み直す</h2>
+<div class="box">
+<label>1枚目：表（CSV）。1列目が目じるし、2列目から数の列（見本は見出し1行＋66行）</label>
+<textarea id="c" class="ta3" spellcheck="false">年,総人口,65歳以上の割合,平均寿命,1000人あたりの出生数,都市に住む人の割合
+1960,93216000,5.7426,67.7,17.2,63.26
+1961,94055000,5.8466,68.35,16.9,64.27
+1962,94933000,5.9534,68.63,17,65.23
+1963,95900000,6.065,69.71,17.3,66.14
+1964,96903000,6.1908,70.21,17.7,67.02
+1965,97952000,6.3299,70.27,18.6,67.88
+1966,98851000,6.5033,70.92,13.7,68.72
+1967,99879000,6.687,71.47,19.4,69.53
+1968,101011000,6.8255,71.61,18.6,70.32
+1969,102219000,6.9541,71.86,18.5,71.09
+1970,103403000,7.0626,71.92,18.8,71.86
+1971,105697000,7.1995,72.81,19.2,72.71
+1972,107188000,7.389,73.15,19.3,73.68
+1973,108707000,7.5701,73.3,19.4,74.63
+1974,110162000,7.742,73.67,18.6,75.41
+1975,111573000,7.9214,74.25,17.1,75.85
+1976,112775000,8.1301,74.69,16.3,75.97
+1977,113872000,8.3587,75.26,15.5,76.03
+1978,114913000,8.5985,75.58,14.9,76.08
+1979,115890000,8.8381,76.11,14.2,76.12
+1980,116807000,9.0687,75.99,13.6,76.17
+1981,117661000,9.3025,76.39,13,76.25
+1982,118480000,9.5404,76.87,12.8,76.35
+1983,119307000,9.7597,76.92,12.7,76.46
+1984,120083000,10.0342,77.29,12.5,76.57
+1985,120837000,10.3509,77.56,11.9,76.69
+1986,121482000,10.6415,78.01,11.4,76.81
+1987,122069000,10.9588,78.43,11.1,76.94
+1988,122578000,11.3077,78.35,10.8,77.07
+1989,123069000,11.7087,78.77,10.2,77.21
+1990,123478000,12.1592,78.84,10,77.34
+1991,123964000,12.6427,79.04,9.9,77.47
+1992,124425000,13.1461,79.08,9.8,77.61
+1993,124829000,13.6451,79.3,9.6,77.75
+1994,125178000,14.1472,79.7,10,77.88
+1995,125472000,14.6601,79.54,9.6,78.02
+1996,125757000,15.2015,80.22,9.7,78.14
+1997,126057000,15.7648,80.42,9.5,78.23
+1998,126400000,16.3197,80.5,9.6,78.33
+1999,126631000,16.8686,80.46,9.4,78.45
+2000,126843000,17.4418,81.08,9.5,78.61
+2001,127149000,18.0343,81.42,9.3,79.16
+2002,127445000,18.5997,81.69,9.2,80.55
+2003,127718000,19.0946,81.76,8.9,82.42
+2004,127761000,19.6216,82.03,8.8,84.37
+2005,127773000,20.2819,81.96,8.4,85.96
+2006,127854000,20.9785,82.32,8.7,87.15
+2007,128001000,21.6267,82.51,8.6,88.27
+2008,128063000,22.2534,82.59,8.7,89.29
+2009,128047000,22.7625,82.93,8.5,90.11
+2010,128070000,23.098,82.84,8.5,90.62
+2011,127833000,23.6527,82.59,8.3,90.86
+2012,127629000,24.5127,83.1,8.2,91.03
+2013,127445000,25.4121,83.33,8.2,91.15
+2014,127276000,26.2262,83.59,8,91.25
+2015,127141000,26.923,83.79,8,91.35
+2016,127076000,27.512,83.98,7.8,91.45
+2017,126972000,27.9778,84.1,7.6,91.55
+2018,126811000,28.3452,84.21,7.4,91.64
+2019,126633000,28.6288,84.36,7,91.72
+2020,126261000,28.9182,84.56,6.8,91.78
+2021,125681593,29.217,84.45,6.6,91.87
+2022,125124989,29.4026,84,6.3,91.98
+2023,124516650,29.5618,84.04,6,92.08
+2024,123975371,29.7808,84.04,5.7,92.19
+2025,123366734,29.9941,,,92.3
+</textarea>
+</div>
+<div class="box">
+<label>2枚目：出典メモ。必須の7項目が1つでも空だと、工房は原稿を作らずに止まります</label>
+<textarea id="s" class="ta2" spellcheck="false"># 出典メモ
+# 1行1項目。「項目: 中身」の形で書きます。
+# ここに書いたものが、そのまま語り原稿の読み上げ文と、概要欄の出典欄になります。
+# 必須の項目が1つでも空だと、工房は原稿を作らずに止まります。
+
+データの名前: 日本の人口まわりの5つの数字
+出したところ: 世界銀行 世界開発指標（World Bank World Development Indicators）
+表の名前: 総人口 / 65歳以上の割合 / 平均寿命 / 1000人あたりの出生数 / 都市に住む人の割合
+URL: https://api.worldbank.org/v2/country/JP/indicator/SP.POP.TOTL?format=json
+取った日: 2026-12-18
+単位: 総人口=人 / 65歳以上の割合=パーセント / 平均寿命=歳 / 1000人あたりの出生数=人 / 都市に住む人の割合=パーセント
+期間: 1960年から2025年
+注記: 世界銀行が各国の統計をまとめ直したものです。日本の公式発表（総務省統計局の人口推計など）とは、推計の方法と確定のタイミングが違うため、年によって数字がずれます。動画では「世界銀行の数字では」と言い切ってから話します。
+読み方の注意: 2025年の平均寿命と出生数は、この表にまだ入っていません。その2つは2024年までで話します。
+</textarea>
+</div>
+<div class="box">
+<label>3枚目：設定</label>
+<textarea id="t" class="ta1" spellcheck="false"># 設定
+# 「項目: 中身」の形で書きます。# の行は読み飛ばします。
+
+チャンネル名: 数字で見る日本
+動画の題名: 日本の人口は、いつから減りはじめたのか
+語りの声: Kyoko
+1文の最大文字数: 48
+章の数: 6
+尺の目標（秒）: 600
+図の横幅: 1920
+図の縦幅: 1080
+章の区切り: 山と谷
+丸め方: 万人
+</textarea>
+</div>
+<div class="btns">
+<button class="b1" id="go">組み直す</button>
+<button class="b2" id="del">出典メモの「取った日」を消してみる</button>
+<button class="b2" id="cut">列を1本減らしてみる</button>
+<button class="b2" id="bad">数字を1つ壊してみる</button>
+<button class="b2" id="reset">最初に戻す</button>
+</div>
+<div class="err" id="e"></div>
+
+<div id="kekka"></div>
+
+<footer>
+元の数字: 世界銀行 世界開発指標（World Bank World Development Indicators）／ 2026-12-18 取得 ／
+世界銀行が各国の統計をまとめ直したものです。日本の公式発表とは、推計の方法と確定のタイミングが違うため、年によって数字がずれます。<br>
+このページは入力をどこにも送りません。動画はYouTubeに投稿していないため、再生数・登録者・広告収益・収益化の審査結果は1つも測っていません。
+</footer>
+</div>
+<script src="engine.bundle.js"></script>
+<script>
+var MOTO = {
+  c: document.getElementById('c').value,
+  s: document.getElementById('s').value,
+  t: document.getElementById('t').value
+};
+var $ = function (id) { return document.getElementById(id); };
+var esc = function (x) { return String(x == null ? '' : x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); };
+
+function csvHonbun(v) { return v; }
+
+function kumu() {
+  $('e').style.display = 'none';
+  try {
+    var y = KOBO.yomu.yomuMoji(csvHonbun($('c').value), $('s').value, $('t').value);
+    if (y.shuttenTarinai.length) {
+      $('e').textContent = '出典メモに足りない項目があります: ' + y.shuttenTarinai.join(' / ') + '\n原稿は作りません。埋めてからもう一度どうぞ。';
+      $('e').style.display = 'block';
+      $('kekka').innerHTML = '';
+      return;
+    }
+    var k = KOBO.kensan.kensan(y);
+    var g = KOBO.genko.genko(y, k);
+    for (var i = 0; i < g.bun.length; i++) { g.bun[i].yomi = KOBO.yomi.yomiNaosu(g.bun[i].honbun).yomi; }
+    kaku(y, k, g);
+  } catch (err) {
+    $('e').textContent = String(err && err.message ? err.message : err);
+    $('e').style.display = 'block';
+  }
+}
+
+function kaku(y, k, g) {
+  var h = [];
+  var ng = 0; for (var i = 0; i < k.kekka.length; i++) if (!k.kekka[i].au) ng++;
+  h.push('<div class="sum">');
+  h.push('<div><b>' + k.tsuuka + '/' + k.zenbu + '</b><span>検算が一致</span></div>');
+  h.push('<div><b>' + ng + '</b><span>合わなかった数字</span></div>');
+  h.push('<div><b>' + g.sho.length + '</b><span>章</span></div>');
+  h.push('<div><b>' + g.bun.length + '</b><span>文</span></div>');
+  h.push('<div><b>' + g.hitoGaMiru.length + '</b><span>人が見る箇所</span></div>');
+  h.push('<div><b>' + g.tsukawanakatta.length + '</b><span>入れなかった数字</span></div>');
+  h.push('<div><b>' + y.csv.kesson.length + '</b><span>欠測</span></div>');
+  h.push('</div>');
+
+  h.push('<h2>出てきた語り原稿</h2><div class="scroll"><table><tr><th>章</th><th>画面に出す文</th><th>字</th><th>耳に入る文</th><th>検算</th></tr>');
+  for (var i = 0; i < g.bun.length; i++) {
+    var b = g.bun[i];
+    h.push('<tr class="' + (b.nagasugi ? 'ng' : '') + '"><td class="n">' + b.sho + '</td><td>' + esc(b.honbun) + '</td><td class="n">' + b.mojisuu + '</td><td>' + esc(b.yomi === b.honbun ? '（同じ）' : b.yomi) + '</td><td>' + esc((b.tsukatta || []).join(' ')) + '</td></tr>');
+  }
+  h.push('</table></div>');
+
+  h.push('<h2>検算（2通りの出し方で突き合わせた全件）</h2><div class="scroll"><table><tr><th>番号</th><th>何の数字か</th><th>値</th><th>出し方</th><th>突き合わせた出し方</th><th>結果</th></tr>');
+  for (var i = 0; i < k.kekka.length; i++) {
+    var rr = k.kekka[i];
+    h.push('<tr class="' + (rr.au ? '' : 'ng') + '"><td>' + rr.id + '</td><td>' + esc(rr.namae) + '</td><td class="n">' + esc(rr.atai) + esc(rr.tani) + '</td><td>' + esc(rr.dashikata) + '</td><td>' + esc(rr.kenshou) + '</td><td>' + (rr.au ? '一致' : '合わない（' + esc(rr.kenshouAtai) + '）') + '</td></tr>');
+  }
+  h.push('</table></div>');
+
+  h.push('<h2>人が見る箇所</h2><table><tr><th>番号</th><th>どこ</th><th>何が決まらないか</th><th>どうするか</th></tr>');
+  for (var i = 0; i < g.hitoGaMiru.length; i++) {
+    var x = g.hitoGaMiru[i];
+    h.push('<tr><td>' + x.id + '</td><td>' + esc(x.doko) + '</td><td>' + esc(x.nani) + '</td><td>' + esc(x.dousuru) + '</td></tr>');
+  }
+  if (!g.hitoGaMiru.length) h.push('<tr><td colspan="4">このデータでは、決まらないところはありませんでした。</td></tr>');
+  h.push('</table>');
+
+  // 図（その場で描く）
+  h.push('<h2>出てきた図</h2><div class="zu">');
+  var W = Number(y.settei['図の横幅']) || 1920, H = Number(y.settei['図の縦幅']) || 1080;
+  var iroList = ['#13564a', '#c9552f', '#2f5fa8', '#7a5b1e', '#6b2f6b'];
+  for (var ri = 0; ri < y.csv.retsu.length; ri++) {
+    var nm = y.csv.retsu[ri], hh = k.hashira[nm];
+    if (!hh) continue;
+    var hito = hh.motoTani === '人' && k.marumeKata === '万人';
+    var mm = hito ? function (v) { return Math.round(v / 10000).toLocaleString('ja-JP'); } : function (v) { return Math.round(v * 10) / 10; };
+    var gg = KOBO.zu.orehen(hh.t, { w: W, h: H, mm: mm, shirushi: hh.yama.slice(0, 3).map(function (p) { return { me: p.me, label: '山 ' + p.me }; }) });
+    var svg = KOBO.zu.orehenSvg(gg, { w: W, h: H, iro: iroList[ri % 5], title: nm + 'の動き', sub: 'いちばん大きいのは' + hh.saidai.me + '年。下がった年は' + hh.he + '年', tani: hh.tn, shutten: '出典: ' + y.shutten['出したところ'] });
+    h.push('<div>' + svg + '<p>' + esc(nm) + 'の折れ線（値はCSVの数そのもの）</p></div>');
+  }
+  h.push('</div>');
+  $('kekka').innerHTML = h.join('');
+}
+
+$('go').onclick = kumu;
+$('reset').onclick = function () { $('c').value = MOTO.c; $('s').value = MOTO.s; $('t').value = MOTO.t; kumu(); };
+$('del').onclick = function () { $('s').value = $('s').value.split('\n').filter(function (l) { return l.indexOf('取った日:') !== 0; }).join('\n'); kumu(); };
+$('cut').onclick = function () {
+  var lines = csvHonbun($('c').value).split('\n');
+  $('c').value = lines.map(function (l) { var c = l.split(','); if (c.length > 2) c.pop(); return c.join(','); }).join('\n');
+  kumu();
+};
+$('bad').onclick = function () {
+  var lines = csvHonbun($('c').value).split('\n');
+  if (lines.length > 2) { var c = lines[2].split(','); c[1] = 'およそ1億'; lines[2] = c.join(','); }
+  $('c').value = lines.join('\n');
+  kumu();
+};
+kumu();
+</script>
+</body></html>
